@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  font-family: "Roboto", sans-serif;
+  background: #000;
+  color: #fff;
+  padding: 0 3rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 0rem;
+  align-items: center;
+}
+
+.logo {
+   max-width: 1200px;
+   display: flex;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.logof {
+  color: grey;
+}
+
+.logos {
+  color: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.git {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.con {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 0.2rem solid #fff;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+
+.section {
+  display: flex;
+  margin: 0 auto;
+  padding-top: 5rem;
+  padding-left: 1rem;
+  max-width: 1200px;
+ background: #000;
+}
+
+.txt {
+   font-family: "Roboto", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #fff; 
+}
+
+.content {
+  margin-left: 12rem;
+  font-family: "Roboto", sans-serif;
+  background: #000;
+
+  text-align: left;
+}
+
+img{
+  width: 300px;
+  height: auto;
+}
+
+
+.dev, img {
+  display: flex;
+  justify-content: space-between;
+   background: #000;
+   color: #fff;
+   padding: 0;
+   margin: 0 auto;
+   align-items: top;
+}
+
+.name {
+  color: rgb(113, 182, 9);
+  font-size: 3rem;
+  padding: 2rem 0rem;
+}
+
+.full {
+  font-size: 2rem;
+  padding-bottom: 1rem;
+  gap: 1rem;
+}
+
+.numbers {
+  display: flex;
+  gap: 2rem;
+  color: #ffffff54;
+}
+
+.firstnumber {
+display: flex;
+gap: 1rem;
+align-items: center;
+}
+.secondnumber {
+display: flex;
+gap: 1rem;
+align-items: center;
+}
+
+.num {
+  font-size: 4rem;
+}
+
+
